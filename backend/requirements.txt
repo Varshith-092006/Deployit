@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+sentence-transformers
+google-genai
+requests
+python-dotenv
+pymupdf
+python-multipart
+websockets
